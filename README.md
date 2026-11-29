@@ -2,7 +2,8 @@
 [![Devpost](https://img.shields.io/badge/Devpost-003e54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/rcortez056-spec)   [![Store](https://img.shields.io/badge/Store-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://store.ramoncortezai.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF00)](https://www.linkedin.com/in/ramon-cortez-a227a2112)
 <a href="https://lounge.ai/@rcortez056"><img src="https://lounge.ai/api/badge/rcortez056" alt="Ramon Cortez on AI Lounge" height="28"></a>
-<a href="https://lnkd.in/p/eZvBV6ZV"><img src="https://img.shields.io/badge/agent--os--mcp-View%20on%20LinkedIn-1f6feb?style=flat-square&logo=linkedin&logoColor=white" alt="agent-os-mcp"></a> <a href="https://lnkd.in/p/eZz8xmGp"><img src="https://img.shields.io/badge/outbound--sdr--agent-View%20on%20LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="outbound-sdr-agent"></a>
+<a href="https://lnkd.in/p/eZvBV6ZV"><img src="https://img.shields.io/badge/agent--os--mcp-View%20on%20LinkedIn-1f6feb?style=flat-square&logo=linkedin&logoColor=white" alt="agent-os-mcp"></a> 
+<a href="https://lnkd.in/p/eZz8xmGp"><img src="https://img.shields.io/badge/outbound--sdr--agent-View%20on%20LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="outbound-sdr-agent"></a>
 <p align="center">
   <sub>58 agents built &nbsp;·&nbsp; 22 live demos &nbsp;·&nbsp; 15 production pipelines &nbsp;·&nbsp; 235+ certifications</sub>
 </p>
