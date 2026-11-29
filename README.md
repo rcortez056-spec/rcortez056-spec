@@ -56,6 +56,11 @@ Production-grade agentic workflows, autonomous backend pipelines, and low-code s
 - **Objective:** Eliminate the gap between natural language intent and GitHub execution.
 - **Mechanism:** Conversational agent layer that reads live repo state, synthesizes commit history, and triggers automated workflows — no terminal required.
 - **Result:** Developers query, review, and act on their codebase through dialogue alone.
+- **To deploy:**
+  **Yes, it's real.** GitBridge AI is a live Node.js webhook server. To use it:
+1. Deploy the server to Railway, Render, or any Node.js host
+2. Connect your GitHub repo via webhook settings
+3. Add your API keys, and it runs in real time
 ---
 *Focused purely on architectural system design and proof-of-work.*
 [Toggle Wars Agent](https://github.com/rcortez056-spec/toggle-wars-agent)
