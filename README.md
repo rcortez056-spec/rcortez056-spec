@@ -48,7 +48,13 @@ Production-grade agentic workflows, autonomous backend pipelines, and low-code s
 ### 2. Autonomous Multi-Agent Orchestrator
 * **Objective:** Concurrent data routing with built-in fail-safe guardrails.
 * **Mechanism:** Bounded tool execution schemas and automated quarantine routing for unhandled edge cases.
+  
+### 3. GitBridge AI
+> *"Talk to your repo like it's a teammate."*
 
+- **Objective:** Eliminate the gap between natural language intent and GitHub execution.
+- **Mechanism:** Conversational agent layer that reads live repo state, synthesizes commit history, and triggers automated workflows — no terminal required.
+- **Result:** Developers query, review, and act on their codebase through dialogue alone.
 ---
 *Focused purely on architectural system design and proof-of-work.*
 [Toggle Wars Agent](https://github.com/rcortez056-spec/toggle-wars-agent)
