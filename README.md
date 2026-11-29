@@ -3,7 +3,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF00)](https://www.linkedin.com/in/ramon-cortez-a227a2112)
 <a href="https://lounge.ai/@rcortez056"><img src="https://lounge.ai/api/badge/rcortez056" alt="Ramon Cortez on AI Lounge" height="28"></a>
 [![agent-os-mcp](https://img.shields.io/badge/agent--os--mcp-View%20on%20LinkedIn-1f6feb?style=flat-square&logo=linkedin&logoColor=white)](https://lnkd.in/p/eZvBV6ZV)
-
+<p align="center">
+  <sub>57 agents built &nbsp;·&nbsp; 22 live demos &nbsp;·&nbsp; 5 production pipelines &nbsp;·&nbsp; 235+ certifications</sub>
+</p>
 Join me on AI Lounge, the AI founder community · lounge.ai/r/@rcortez056 (invite code RCORTEZ056)
 
 Production-grade agentic workflows, autonomous backend pipelines, and low-code system design engineered for scalable business operations.
