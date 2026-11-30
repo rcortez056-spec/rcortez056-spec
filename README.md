@@ -9,7 +9,6 @@
 
 ![Ramon's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rcortez056-spec&show_icons=true&theme=dark&hide_border=true)
 
-Join me on AI Lounge, the AI founder community · lounge.ai/r/@rcortez056 (invite code RCORTEZ056)
 
 Production-grade agentic workflows, autonomous backend pipelines, and low-code system design engineered for scalable business operations.
 
@@ -67,3 +66,6 @@ Production-grade agentic workflows, autonomous backend pipelines, and low-code s
 ---
 *Focused purely on architectural system design and proof-of-work.*
 [Toggle Wars Agent](https://github.com/rcortez056-spec/toggle-wars-agent)
+
+---
+Join me on AI Lounge, the AI founder community · lounge.ai/r/@rcortez056 (invite code RCORTEZ056)
