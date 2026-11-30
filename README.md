@@ -6,6 +6,9 @@
 <p align="center">
   <sub>58 agents built &nbsp;·&nbsp; 22 live demos &nbsp;·&nbsp; 15 production pipelines &nbsp;·&nbsp; 235+ certifications</sub>
 </p>
+
+![Ramon's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rcortez056-spec&show_icons=true&theme=dark&hide_border=true)
+
 Join me on AI Lounge, the AI founder community · lounge.ai/r/@rcortez056 (invite code RCORTEZ056)
 
 Production-grade agentic workflows, autonomous backend pipelines, and low-code system design engineered for scalable business operations.
