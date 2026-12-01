@@ -1,12 +1,21 @@
 <svg width="400" height="180" viewBox="0 0 400 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @keyframes pulse-rc {
+        0%, 100% { opacity: 0.75; filter: drop-shadow(0 0 3px #ff6b35aa); }
+        50%       { opacity: 1;    filter: drop-shadow(0 0 12px #ff6b35) drop-shadow(0 0 24px #ff6b3566); }
+      }
+      .rc { animation: pulse-rc 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
   <rect width="400" height="180" rx="12" fill="#0d0d14" stroke="#00ff8833" stroke-width="1"/>
 
   <!-- Title -->
   <text x="20" y="32" font-family="monospace" font-size="13" font-weight="bold" fill="#00ff88">Stats</text>
   <line x1="20" y1="40" x2="380" y2="40" stroke="#00ff8833" stroke-width="1"/>
 
-  <!-- RC Monogram (orange) -->
-  <text x="298" y="118" font-family="Georgia, serif" font-size="58" font-weight="bold" fill="#ff6b35" opacity="0.90" letter-spacing="-2">RC</text>
+  <!-- RC Monogram (pulsing orange) -->
+  <text class="rc" x="298" y="118" font-family="Georgia, serif" font-size="58" font-weight="bold" fill="#ff6b35" letter-spacing="-2">RC</text>
 
   <!-- Row 1: Stars -->
   <text x="20" y="68" font-family="monospace" font-size="14" fill="#00ff88">★</text>
