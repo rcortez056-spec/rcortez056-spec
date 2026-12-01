@@ -11,16 +11,7 @@
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rcortez056-spec&background=050508&ring=00ff88&fire=00ff88&currStreakLabel=00ff88&sideLabels=00ff88&dates=7a8299&stroke=00ff8833&currStreakNum=eceef5&sideNums=eceef5" height="160" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/GitHub%20Grade-B---%2300ff88?style=flat-square&labelColor=0d0d14&color=00ff88" />
-  &nbsp;
-  <img src="https://img.shields.io/github/issues/rcortez056-spec/rcortez056-spec?style=flat-square&label=Issues&labelColor=0d0d14&color=00ff88" />
-  &nbsp;
-  <img src="https://img.shields.io/github/commit-activity/t/rcortez056-spec/rcortez056-spec?style=flat-square&label=Commits&labelColor=0d0d14&color=00ff88" />
-</p>
+<img align="right" width="45%" src="https://github-readme-stats.vercel.app/api?username=rcortez056-spec&show_icons=true&theme=dark&hide_border=true&count_private=true" />
 
 ## ⬡ Live Cybersecurity AI Demos
 
