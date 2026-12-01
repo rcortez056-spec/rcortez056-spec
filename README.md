@@ -15,7 +15,7 @@
 
 ### 🔗 [ramoncortezai-demos.vercel.app](https://ramoncortezai-demos.vercel.app)
 
-<img align="right" width="420" src="stats-card.gif" />
+<img align="right" width="420" src="stats-card-v2.gif" />
 
 Three autonomous AI systems — live in your browser, no setup required.
 
