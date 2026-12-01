@@ -81,7 +81,7 @@ Production-grade agentic workflows, autonomous backend pipelines, and low-code s
 - **Mechanism:** Conversational agent layer that reads live repo state, synthesizes commit history, and triggers automated workflows — no terminal required.
 - **Result:** Developers query, review, and act on their codebase through dialogue alone.
 
-  **Yes, it's real.** GitBridge AI is a live Node.js webhook server. To use it:
+  <span style="color:#00ff88">**Yes, it's real.**</span> GitBridge AI is a live Node.js webhook server. To use it:
 1. Deploy the server to Railway, Render, or any Node.js host
 2. Connect your GitHub repo via webhook settings
 3. Add your API keys, and it runs in real time
