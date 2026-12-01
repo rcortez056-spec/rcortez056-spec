@@ -11,31 +11,23 @@
 
 ---
 
-## ⬡ Live Cybersecurity AI Demos
+<img align="right" width="45%" src="https://github-readme-stats.vercel.app/api?username=rcortez056-spec&show_icons=true&theme=dark&hide_border=true" />
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## ⬡ Live Cybersecurity AI Demos
 
 ### 🔗 [ramoncortezai-demos.vercel.app](https://ramoncortezai-demos.vercel.app)
 
 Two autonomous AI systems — live in your browser, no setup required.
 
-| Demo | What It Does |
-|------|-------------|
-| **[ARS](https://ramoncortezai-demos.vercel.app/ars-demo.html)** — Autonomous Reasoning System | AI reasons through threats step-by-step: Domain Age → DKIM → SPF → Payload Analysis → Confidence Score. Autonomous **BLOCK / QUARANTINE / CLEAR** verdicts. Full explainability. Immutable reasoning ledger. |
-| **[Avengers SOC](https://ramoncortezai-demos.vercel.app/avengers-soc.html)** — Security Ops Dashboard | Three AI systems unified — Email Threat Detector, Sentinel Guard Engine, and Immutable State Ledger — running live every 2.5 seconds. |
+**[ARS — Autonomous Reasoning System](https://ramoncortezai-demos.vercel.app/ars-demo.html)**
+AI reasons step-by-step: Domain Age → DKIM → SPF → Payload Analysis → Confidence Score. Autonomous **BLOCK / QUARANTINE / CLEAR** verdicts with full explainability and an immutable reasoning ledger.
+
+**[Avengers SOC — Security Ops Dashboard](https://ramoncortezai-demos.vercel.app/avengers-soc.html)**
+Three AI systems unified — Email Threat Detector, Sentinel Guard Engine, and Immutable State Ledger — running live every 2.5 seconds.
 
 > Built with zero frameworks, zero backends. The reasoning chain IS the UI.
 
-</td>
-<td width="50%" valign="top">
-
-![Ramon's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rcortez056-spec&show_icons=true&theme=dark&hide_border=true)
-
-</td>
-</tr>
-</table>
+<br clear="right"/>
 
 ---
 
@@ -53,7 +45,7 @@ Production-grade agentic workflows, autonomous backend pipelines, and low-code s
        
    [Access Full Client Package & Scope Guide](https://docs.google.com/document/d/1W3kjragvEpsg12eQYstqhjrljtsLWjqaclg2ety8eFY/edit?tab=t.0#heading=h.do45k9b144gm)
   > ⚠️ **Calendar is for prospective clients only.** Business owners looking to implement AI automation only — not for networking or general Q&A.
-  
+
 ## Deterministic Guardrail Enforcement
 
 **Schema Validation · Credential Scanning · State Machine Routing**
@@ -87,12 +79,14 @@ Production-grade agentic workflows, autonomous backend pipelines, and low-code s
 - **Objective:** Eliminate the gap between natural language intent and GitHub execution.
 - **Mechanism:** Conversational agent layer that reads live repo state, synthesizes commit history, and triggers automated workflows — no terminal required.
 - **Result:** Developers query, review, and act on their codebase through dialogue alone.
-- 
+
   **Yes, it's real.** GitBridge AI is a live Node.js webhook server. To use it:
 1. Deploy the server to Railway, Render, or any Node.js host
 2. Connect your GitHub repo via webhook settings
 3. Add your API keys, and it runs in real time
+
 ---
+
 *Focused purely on architectural system design and proof-of-work.*
 [Toggle Wars Agent](https://github.com/rcortez056-spec/toggle-wars-agent)
 
