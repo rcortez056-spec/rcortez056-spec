@@ -15,8 +15,6 @@
 
 ### 🔗 [ramoncortezai-demos.vercel.app](https://ramoncortezai-demos.vercel.app)
 
-<img align="right" width="420" src="stats-card-v2.gif" />
-
 Three autonomous AI systems — live in your browser, no setup required.
 
 **[ARS — Autonomous Reasoning System](https://ramoncortezai-demos.vercel.app/ars-demo.html)**
@@ -30,7 +28,7 @@ Talk to your repo in plain English. Ask about commits, diffs, branches, and open
 
 > Built with zero frameworks, zero backends. The reasoning chain IS the UI.
 
-<br clear="right"/>
+<p align="center"><img width="420" src="stats-card-v2.gif" /></p>
 
 ---
 
