@@ -28,7 +28,7 @@ Talk to your repo in plain English. Ask about commits, diffs, branches, and open
 
 > Built with zero frameworks, zero backends. The reasoning chain IS the UI.
 
-<p align="center"><img width="420" src="stats-card-v3.gif" /></p>
+<p align="center"><img width="420" src="stats-card-v3.gif?v=3" /></p>
 
 ---
 
