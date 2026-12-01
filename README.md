@@ -86,6 +86,8 @@ Production-grade agentic workflows, autonomous backend pipelines, and low-code s
 2. Connect your GitHub repo via webhook settings
 3. Add your API keys, and it runs in real time
 
+[**📦 Get the Setup Guide →**](https://store.ramoncortezai.com/b/EAbi6)
+
 ---
 
 *Focused purely on architectural system design and proof-of-work.*
