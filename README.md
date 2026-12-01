@@ -11,7 +11,7 @@
 
 ---
 
-<img align="right" width="380" src="stats-card.svg" />
+<img align="right" width="420" src="stats-card.gif" />
 
 ## ⬡ Live Cybersecurity AI Demos
 
