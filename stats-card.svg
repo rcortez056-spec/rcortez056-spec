@@ -5,8 +5,8 @@
   <text x="20" y="32" font-family="monospace" font-size="13" font-weight="bold" fill="#00ff88">Stats</text>
   <line x1="20" y1="40" x2="380" y2="40" stroke="#00ff8833" stroke-width="1"/>
 
-  <!-- GitHub Octocat (orange) -->
-  <text x="300" y="130" font-family="monospace" font-size="72" fill="#ff6b35" opacity="0.85">⬡</text>
+  <!-- RC Monogram (orange) -->
+  <text x="298" y="118" font-family="Georgia, serif" font-size="58" font-weight="bold" fill="#ff6b35" opacity="0.90" letter-spacing="-2">RC</text>
 
   <!-- Row 1: Stars -->
   <text x="20" y="68" font-family="monospace" font-size="14" fill="#00ff88">★</text>
