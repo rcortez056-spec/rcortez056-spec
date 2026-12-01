@@ -1,0 +1,35 @@
+<svg width="400" height="180" viewBox="0 0 400 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="180" rx="12" fill="#0d0d14" stroke="#00ff8833" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="20" y="32" font-family="monospace" font-size="13" font-weight="bold" fill="#00ff88">Stats</text>
+  <line x1="20" y1="40" x2="380" y2="40" stroke="#00ff8833" stroke-width="1"/>
+
+  <!-- GitHub Octocat (orange) -->
+  <text x="300" y="130" font-family="monospace" font-size="72" fill="#ff6b35" opacity="0.85">⬡</text>
+
+  <!-- Row 1: Stars -->
+  <text x="20" y="68" font-family="monospace" font-size="14" fill="#00ff88">★</text>
+  <text x="44" y="68" font-family="monospace" font-size="13" fill="#a0aabf">Total Stars:</text>
+  <text x="200" y="68" font-family="monospace" font-size="13" font-weight="bold" fill="#eceef5">2</text>
+
+  <!-- Row 2: Commits -->
+  <text x="20" y="94" font-family="monospace" font-size="14" fill="#00ff88">◎</text>
+  <text x="44" y="94" font-family="monospace" font-size="13" fill="#a0aabf">Total Commits:</text>
+  <text x="200" y="94" font-family="monospace" font-size="13" font-weight="bold" fill="#eceef5">724</text>
+
+  <!-- Row 3: PRs -->
+  <text x="20" y="120" font-family="monospace" font-size="14" fill="#00ff88">⇅</text>
+  <text x="44" y="120" font-family="monospace" font-size="13" fill="#a0aabf">Total PRs:</text>
+  <text x="200" y="120" font-family="monospace" font-size="13" font-weight="bold" fill="#eceef5">13</text>
+
+  <!-- Row 4: Issues -->
+  <text x="20" y="146" font-family="monospace" font-size="14" fill="#00ff88">⊙</text>
+  <text x="44" y="146" font-family="monospace" font-size="13" fill="#a0aabf">Total Issues:</text>
+  <text x="200" y="146" font-family="monospace" font-size="13" font-weight="bold" fill="#eceef5">1</text>
+
+  <!-- Row 5: Contributed to -->
+  <text x="20" y="168" font-family="monospace" font-size="11" fill="#00ff88">▣</text>
+  <text x="44" y="168" font-family="monospace" font-size="13" fill="#a0aabf">Contributed to:</text>
+  <text x="200" y="168" font-family="monospace" font-size="13" font-weight="bold" fill="#eceef5">65</text>
+</svg>
