@@ -1,18 +1,48 @@
-# AI Solutions Architect & Multi-Agent Systems
-[![Devpost](https://img.shields.io/badge/Devpost-003e54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/rcortez056-spec) [![DoraHacks](https://img.shields.io/badge/DoraHacks-Builder-ff6b35?style=for-the-badge&logo=hackthebox&logoColor=white)](https://dorahacks.io/builder/rcortez056-spec)   [![Store](https://img.shields.io/badge/Store-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://store.ramoncortezai.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF00)](https://www.linkedin.com/in/ramon-cortez-a227a2112)
+# Ramon Cortez · AI Systems Architect
+
+[![Devpost](https://img.shields.io/badge/Devpost-003e54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/rcortez056-spec) [![DoraHacks](https://img.shields.io/badge/DoraHacks-Builder-ff6b35?style=for-the-badge&logo=hackthebox&logoColor=white)](https://dorahacks.io/builder/rcortez056-spec) [![Store](https://img.shields.io/badge/Store-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://store.ramoncortezai.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF00)](https://www.linkedin.com/in/ramon-cortez-a227a2112)
+
 <a href="https://lounge.ai/@rcortez056"><img src="https://lounge.ai/api/badge/rcortez056" alt="Ramon Cortez on AI Lounge" height="28"></a>
 <a href="https://lnkd.in/p/eZvBV6ZV"><img src="https://img.shields.io/badge/agent--os--mcp-View%20on%20LinkedIn-1f6feb?style=flat-square&logo=linkedin&logoColor=white" alt="agent-os-mcp"></a> <a href="https://lnkd.in/p/eZz8xmGp"><img src="https://img.shields.io/badge/outbound--sdr--agent-View%20on%20LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="outbound-sdr-agent"></a>
+
 <p align="center">
   <sub>58 agents built &nbsp;·&nbsp; 22 live demos &nbsp;·&nbsp; 15 production pipelines &nbsp;·&nbsp; 235+ certifications</sub>
 </p>
 
+---
+
+## ⬡ Live Cybersecurity AI Demos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔗 [ramoncortezai-demos.vercel.app](https://ramoncortezai-demos.vercel.app)
+
+Two autonomous AI systems — live in your browser, no setup required.
+
+| Demo | What It Does |
+|------|-------------|
+| **[ARS](https://ramoncortezai-demos.vercel.app/ars-demo.html)** — Autonomous Reasoning System | AI reasons through threats step-by-step: Domain Age → DKIM → SPF → Payload Analysis → Confidence Score. Autonomous **BLOCK / QUARANTINE / CLEAR** verdicts. Full explainability. Immutable reasoning ledger. |
+| **[Avengers SOC](https://ramoncortezai-demos.vercel.app/avengers-soc.html)** — Security Ops Dashboard | Three AI systems unified — Email Threat Detector, Sentinel Guard Engine, and Immutable State Ledger — running live every 2.5 seconds. |
+
+> Built with zero frameworks, zero backends. The reasoning chain IS the UI.
+
+</td>
+<td width="50%" valign="top">
+
 ![Ramon's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rcortez056-spec&show_icons=true&theme=dark&hide_border=true)
 
+</td>
+</tr>
+</table>
+
+---
 
 Production-grade agentic workflows, autonomous backend pipelines, and low-code system design engineered for scalable business operations.
 
 ## 🔗 Direct Access & Proof-of-Work
+
 * **Client Portfolio & Services:** [View Contra Profile](https://ramoncortezzsa1ogcv.contra.com/)
   
    [Restaurant & Event Catering Qualification Knowledge Base](https://userdata-bcbe5a.stack.tryrelevance.com/files/knowledge_set/4739e460-d5a5-4f1e-accc-ed10229b2ee0/restaurant_event_catering_qualification_knowledge_base_pdf/fdba54c5-dbd7-48dd-a6ac-be7867212ff6.pdf)
@@ -24,14 +54,13 @@ Production-grade agentic workflows, autonomous backend pipelines, and low-code s
    [Access Full Client Package & Scope Guide](https://docs.google.com/document/d/1W3kjragvEpsg12eQYstqhjrljtsLWjqaclg2ety8eFY/edit?tab=t.0#heading=h.do45k9b144gm)
   > ⚠️ **Calendar is for prospective clients only.** Business owners looking to implement AI automation only — not for networking or general Q&A.
   
-   ## Deterministic Guardrail Enforcement
+## Deterministic Guardrail Enforcement
 
-   **Schema Validation · Credential Scanning · State Machine Routing**
-  >Built for enterprise environments where failure is not an option.
-  
-  ![Deterministic Guardrail Enforcement](https://github.com/rcortez056-spec/spec-assets/blob/79c8b235db81d9fb33ed418913ea4781604b252f/Screenshot_10-11-2026_184710_gemini.google.com.jpeg)
-  
-  
+**Schema Validation · Credential Scanning · State Machine Routing**
+> Built for enterprise environments where failure is not an option.
+
+![Deterministic Guardrail Enforcement](https://github.com/rcortez056-spec/spec-assets/blob/79c8b235db81d9fb33ed418913ea4781604b252f/Screenshot_10-11-2026_184710_gemini.google.com.jpeg)
+
 ---
 
 ## 🏗️ Core Architecture Stack
@@ -68,4 +97,5 @@ Production-grade agentic workflows, autonomous backend pipelines, and low-code s
 [Toggle Wars Agent](https://github.com/rcortez056-spec/toggle-wars-agent)
 
 ---
+
 Join me on AI Lounge, the AI founder community · lounge.ai/r/@rcortez056 (invite code RCORTEZ056)
