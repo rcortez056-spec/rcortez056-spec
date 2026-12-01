@@ -11,11 +11,11 @@
 
 ---
 
-<img align="right" width="420" src="stats-card.gif" />
-
 ## ⬡ Live Cybersecurity AI Demos
 
 ### 🔗 [ramoncortezai-demos.vercel.app](https://ramoncortezai-demos.vercel.app)
+
+<img align="right" width="420" src="stats-card.gif" />
 
 Three autonomous AI systems — live in your browser, no setup required.
 
