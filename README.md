@@ -11,7 +11,11 @@
 
 ---
 
-<img align="right" width="45%" src="https://github-readme-stats.vercel.app/api?username=rcortez056-spec&show_icons=true&theme=dark&hide_border=true" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rcortez056-spec&show_icons=true&theme=dark&hide_border=true&count_private=true" height="150" />
+  &nbsp;
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rcortez056-spec&theme=dark&hide_border=true" height="150" />
+</p>
 
 ## ⬡ Live Cybersecurity AI Demos
 
