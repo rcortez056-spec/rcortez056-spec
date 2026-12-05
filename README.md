@@ -11,11 +11,16 @@
 
 ---
 
-## ⬡ Live Cybersecurity AI Demos
+## ⬡ Live Demos
 
 ### 🔗 [ramoncortezai-demos.vercel.app](https://ramoncortezai-demos.vercel.app)
 
-Three autonomous AI systems — live in your browser, no setup required.
+**[UNIT-01 — Agent Face](https://ramoncortezai-demos.vercel.app/agent-face.html)**
+Interactive wireframe mesh AI face. Cursor-tracking pupils, animated circuit traces, state machine (IDLE / THINKING / ALERT). Pure SVG — zero frameworks.
+
+---
+
+Four autonomous AI systems — live in your browser, no setup required.
 
 **[ARS — Autonomous Reasoning System](https://ramoncortezai-demos.vercel.app/ars-demo.html)**
 AI reasons step-by-step: Domain Age → DKIM → SPF → Payload Analysis → Confidence Score. Autonomous **BLOCK / QUARANTINE / CLEAR** verdicts with full explainability and an immutable reasoning ledger.
