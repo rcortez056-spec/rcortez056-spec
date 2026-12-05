@@ -36,13 +36,16 @@ Intercepts every outbound API call an AI agent attempts to make — scoring it a
 
 > Built with zero frameworks, zero backends. The reasoning chain IS the UI.
 
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=rcortez056-spec&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=rcortez056-spec&theme=radical&hide_border=true&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=rcortez056-spec&theme=radical&hide_border=true&ring=00e5ff&fire=ff2d78&currStreakLabel=b8ff00)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=rcortez056-spec&theme=radical&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=rcortez056-spec&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
 
 
 
