@@ -31,7 +31,9 @@ Intercepts every outbound API call an AI agent attempts to make — scoring it a
 
 > Built with zero frameworks, zero backends. The reasoning chain IS the UI.
 
-<p align="center"><img width="420" src="stats-card-v2.gif" /></p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rcortez056-spec&show_icons=true&theme=dark&hide_border=true&count_private=true" />
+</p>
 
 ---
 
