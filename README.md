@@ -32,7 +32,7 @@ Intercepts every outbound API call an AI agent attempts to make — scoring it a
 > Built with zero frameworks, zero backends. The reasoning chain IS the UI.
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=rcortez056-spec&theme=dark&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=rcortez056-spec&theme=dark&hide_border=true&ring=00FF00&fire=00FF00&currStreakLabel=00FF00" />
 </p>
 
 ---
