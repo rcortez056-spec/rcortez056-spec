@@ -6,7 +6,7 @@
 <a href="https://lnkd.in/p/eZvBV6ZV"><img src="https://img.shields.io/badge/agent--os--mcp-View%20on%20LinkedIn-1f6feb?style=flat-square&logo=linkedin&logoColor=white" alt="agent-os-mcp"></a> <a href="https://lnkd.in/p/eZz8xmGp"><img src="https://img.shields.io/badge/outbound--sdr--agent-View%20on%20LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="outbound-sdr-agent"></a>
 
 <p align="center">
-  <sub>60 agents built &nbsp;·&nbsp; 26 live demos &nbsp;·&nbsp; 15 production pipelines &nbsp;·&nbsp; 235+ certifications</sub>
+  <sub>60 agents built &nbsp;·&nbsp; 27 live demos &nbsp;·&nbsp; 15 production pipelines &nbsp;·&nbsp; 235+ certifications</sub>
 </p>
 
 ---
@@ -37,7 +37,15 @@ Intercepts every outbound API call an AI agent attempts to make — scoring it a
 > Built with zero frameworks, zero backends. The reasoning chain IS the UI.
 
 <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rcortez056-spec&show_icons=true&theme=dark&hide_border=true&title_color=00FF00&icon_color=00FF00&text_color=ffffff&bg_color=0d1117" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=rcortez056-spec&theme=dark&hide_border=true&ring=00FF00&fire=00FF00&currStreakLabel=00FF00" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rcortez056-spec&layout=compact&theme=dark&hide_border=true&title_color=00FF00&text_color=ffffff&bg_color=0d1117" />
 </p>
 
 ---
