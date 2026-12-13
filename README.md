@@ -53,7 +53,27 @@ Each one has tests, CI, and an Honest limits section.
 </tr>
 </table>
 
+<table>
+<tr>
+<td valign="top">
+
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=rcortez056-spec&theme=radical&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+
+</td>
+<td valign="middle">
+
+**Built this month**
+
+- [readme-check](https://github.com/rcortez056-spec/readme-check): checks a README against the repo
+- [env-check](https://github.com/rcortez056-spec/env-check): compares .env files with .env.example
+- [agent-trace-diff](https://github.com/rcortez056-spec/agent-trace-diff): diffs two agent run traces
+- [schema-drift](https://github.com/rcortez056-spec/schema-drift): finds schema changes between versions
+- [cron-map](https://github.com/rcortez056-spec/cron-map): draws a week of cron jobs and their collisions
+- [log-lens](https://github.com/rcortez056-spec/log-lens): finds error spikes and quiet gaps in logs
+
+</td>
+</tr>
+</table>
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
