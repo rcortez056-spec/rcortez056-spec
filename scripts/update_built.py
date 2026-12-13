@@ -29,6 +29,17 @@ def clean(text):
     return re.sub(r"\s+", " ", text or "").strip()
 
 
+def short(desc):
+    """First sentence, cut at a colon, then at a comma if still long."""
+    if not desc:
+        return ""
+    t = re.split(r"(?<=[.!?])\s", desc)[0].split(":")[0].rstrip(".")
+    if len(t) > 80:
+        cut = t.rfind(",", 25, 80)
+        t = t[:cut] if cut != -1 else t[:80].rsplit(" ", 1)[0]
+    return t.strip()
+
+
 def build(repos):
     keep = [r for r in repos
             if not r.get("fork") and not r.get("archived") and not r.get("private")
@@ -37,7 +48,7 @@ def build(repos):
     lines = []
     for r in keep[:LIMIT]:
         desc = clean(r.get("description"))
-        first = re.split(r"(?<=[.!?])\s", desc)[0] if desc else ""
+        first = short(desc)
         tail = f": {first}" if first else ""
         lines.append(f"- [{r['name']}]({r['html_url']}){tail}")
     return "\n".join(lines)
