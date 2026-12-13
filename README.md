@@ -37,10 +37,23 @@ Intercepts every outbound API call an AI agent attempts to make — scoring it a
 > Built with zero frameworks, zero backends. The reasoning chain IS the UI.
 
 # 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=rcortez056-spec&theme=radical&hide_border=true&ring=00e5ff&fire=ff2d78&currStreakLabel=b8ff00)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=rcortez056-spec&theme=radical&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<table>
+<tr>
+<td valign="top">
 
-**This month:** one new open-source tool a day through Dec 31. Each one has tests, CI, and an Honest limits section.
+![](https://streak-stats.demolab.com/?user=rcortez056-spec&theme=radical&hide_border=true&ring=00e5ff&fire=ff2d78&currStreakLabel=b8ff00)
+</td>
+<td valign="middle">
+
+**This month**<br/>
+One new open-source tool a day through Dec 31.<br/>
+Each one has tests, CI, and an Honest limits section.
+
+</td>
+</tr>
+</table>
+
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=rcortez056-spec&theme=radical&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
