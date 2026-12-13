@@ -65,12 +65,12 @@ Each one has tests, CI, and an Honest limits section.
 **Built this month**
 
 <!-- BUILT:START -->
-- [readme-check](https://github.com/rcortez056-spec/readme-check): checks a README against the repo
-- [env-check](https://github.com/rcortez056-spec/env-check): compares .env files with .env.example
-- [agent-trace-diff](https://github.com/rcortez056-spec/agent-trace-diff): diffs two agent run traces
-- [schema-drift](https://github.com/rcortez056-spec/schema-drift): finds schema changes between versions
-- [cron-map](https://github.com/rcortez056-spec/cron-map): draws a week of cron jobs and their collisions
-- [log-lens](https://github.com/rcortez056-spec/log-lens): finds error spikes and quiet gaps in logs
+- [log-lens](https://github.com/rcortez056-spec/log-lens): Turn a log file into an error timeline: spikes, grouped repeated errors, and quiet gaps.
+- [cron-map](https://github.com/rcortez056-spec/cron-map): Draw a crontab as a week map, find jobs that start together, and get suggested minute changes.
+- [schema-drift](https://github.com/rcortez056-spec/schema-drift): Compare two JSON samples and see what changed in their structure, and which changes would break code.
+- [agent-trace-diff](https://github.com/rcortez056-spec/agent-trace-diff): Finds where two runs of an AI agent split apart: the first differing step and what changed inside it.
+- [env-check](https://github.com/rcortez056-spec/env-check): Compares the environment variables your code reads with your .env.example.
+- [readme-check](https://github.com/rcortez056-spec/readme-check): Checks a README's links, file paths and commands against the repo.
 <!-- BUILT:END -->
 
 </td>
