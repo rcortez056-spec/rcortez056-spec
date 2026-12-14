@@ -114,9 +114,7 @@ Production-grade agentic workflows, autonomous backend pipelines, and low-code s
 
 ---
 
-## ⚡ Featured System Blueprints
-
-### GitBridge AI
+## ⚡ GitBridge AI
 > *"Talk to your repo like it's a teammate."*
 
 - **Objective:** Eliminate the gap between natural language intent and GitHub execution.
