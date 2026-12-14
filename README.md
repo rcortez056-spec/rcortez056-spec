@@ -116,16 +116,7 @@ Production-grade agentic workflows, autonomous backend pipelines, and low-code s
 
 ## ⚡ Featured System Blueprints
 
-### 1. Four-System Unified Pipeline
-* **Objective:** Eliminate operational fragmentation across disparate CRM, communication, and database endpoints.
-* **Mechanism:** Asynchronous event ingestion, strict JSON schema validation, and deterministic intent routing.
-* **Result:** Zero-friction execution without human bottlenecks or manual oversight.
-
-### 2. Autonomous Multi-Agent Orchestrator
-* **Objective:** Concurrent data routing with built-in fail-safe guardrails.
-* **Mechanism:** Bounded tool execution schemas and automated quarantine routing for unhandled edge cases.
-  
-### 3. GitBridge AI
+### GitBridge AI
 > *"Talk to your repo like it's a teammate."*
 
 - **Objective:** Eliminate the gap between natural language intent and GitHub execution.
