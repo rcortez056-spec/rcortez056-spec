@@ -37,7 +37,7 @@ Intercepts every outbound API call an AI agent attempts to make — scoring it a
 > Built with zero frameworks, zero backends. The reasoning chain IS the UI.
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=rcortez056-spec&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<img src="https://github-contributor-stats.vercel.app/api?username=rcortez056-spec&limit=5&theme=dark&combine_all_yearly_contributions=true" width="320" alt="Top contributed repos">
 
 # 📊 GitHub Stats:
 <table>
