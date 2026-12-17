@@ -30,7 +30,7 @@ Four autonomous AI systems — live in your browser, no setup required.
 AI reasons step-by-step: Domain Age → DKIM → SPF → Payload Analysis → Confidence Score. Autonomous **BLOCK / QUARANTINE / CLEAR** verdicts with full explainability and an immutable reasoning ledger.
 
 **[Avengers SOC — Security Ops Dashboard](https://ramoncortezai-demos.vercel.app/avengers-soc.html)**
-Three AI systems unified — Email Threat Detector, Sentinel Guard Engine, and Immutable State Ledger — running live every 2.5 seconds.
+Three AI systems unified — Email Threat Detector, Sentinel Guard Engine, and Tamper-Evident State Ledger — running live every 2.5 seconds.
 
 **[GitBridge AI — Natural Language GitHub Interface](https://ramoncortezai-demos.vercel.app/gitbridge-demo.html)**
 Talk to your repo in plain English. Ask about commits, diffs, branches, and open issues — the agent parses intent, routes the query, and shows the action log live. Zero setup, works instantly.
