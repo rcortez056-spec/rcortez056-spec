@@ -68,7 +68,7 @@ Each one has tests, CI, and an Honest limits section.
 **Built this month**
 
 <!-- BUILT:START -->
-- [answer-checker](https://github.com/rcortez056-spec/answer-checker): Rule checks for LLM output (JSON schema, numbers
+- [answer-checker](https://github.com/rcortez056-spec/answer-checker): Rule checks for LLM output (JSON schema, numbers, requird fields)
 - [retry-storm](https://github.com/rcortez056-spec/retry-storm): Retry with backoff, jitter and a shared retry budget
 - [paste-guard](https://github.com/rcortez056-spec/paste-guard): Check text for secrets and personal data before you paste it
 - [log-lens](https://github.com/rcortez056-spec/log-lens): Turn a log file into an error timeline
