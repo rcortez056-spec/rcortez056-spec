@@ -37,14 +37,12 @@ Intercepts every outbound API call an AI agent attempts to make — scoring it a
 > Built with zero frameworks, zero backends. The reasoning chain IS the UI.
 
 ### 🔝 Top Contributed Repo
-<img src="https://github-contributor-stats.vercel.app/api?username=rcortez056-spec&limit=5&theme=dark&combine_all_yearly_contributions=true" width="320" alt="Top contributed repos">
-
-# 📊 GitHub Stats:
 <table>
 <tr>
 <td valign="top">
 
-![](https://streak-stats.demolab.com/?user=rcortez056-spec&theme=radical&hide_border=true&ring=00e5ff&fire=ff2d78&currStreakLabel=b8ff00)
+<img src="https://github-contributor-stats.vercel.app/api?username=rcortez056-spec&limit=5&theme=dark&combine_all_yearly_contributions=true" width="320" alt="Top contributed repos">
+
 </td>
 <td valign="middle">
 
@@ -52,6 +50,16 @@ Intercepts every outbound API call an AI agent attempts to make — scoring it a
 One new open-source tool a day through Dec 31.<br/>
 Each one has tests, CI, and an Honest limits section.
 
+</td>
+</tr>
+</table>
+
+# 📊 GitHub Stats:
+<table>
+<tr>
+<td valign="top">
+
+![](https://streak-stats.demolab.com/?user=rcortez056-spec&theme=radical&hide_border=true&ring=00e5ff&fire=ff2d78&currStreakLabel=b8ff00)
 </td>
 </tr>
 </table>
