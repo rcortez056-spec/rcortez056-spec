@@ -36,7 +36,7 @@ Three AI systems unified — Email Threat Detector, Sentinel Guard Engine, and I
 Talk to your repo in plain English. Ask about commits, diffs, branches, and open issues — the agent parses intent, routes the query, and shows the action log live. Zero setup, works instantly.
 
 **[Airlock — Egress & API Action Firewall](https://github.com/rcortez056-spec/airlock)**
-Intercepts every outbound API call an AI agent attempts to make — scoring it against a threat rules engine before it fires. BLOCK / QUARANTINE / ALLOW verdicts logged to a tamper-evident SHA-256 hash-chained immutable ledger. Zero dependencies.
+Intercepts every outbound API call an AI agent attempts to make — scoring it against a threat rules engine before it fires. BLOCK / QUARANTINE / ALLOW verdicts logged to a tamper-evident, append-only SHA-256 hash-chained ledger. Zero dependencies.
 
 > Built with zero frameworks, zero backends. The reasoning chain IS the UI.
 
