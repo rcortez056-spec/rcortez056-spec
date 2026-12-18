@@ -69,6 +69,7 @@ Each one has tests, CI, and an Honest limits section.
 **Built this month**
 
 <!-- BUILT:START -->
+- [prompt-clash](https://github.com/rcortez056-spec/prompt-clash): Find instructions that contradict each other inside an AI agent's system prompt
 - [red-team-harness](https://github.com/rcortez056-spec/red-team-harness): Attack your own AI agent and see what breaks
 - [agent-action-ledger](https://github.com/rcortez056-spec/agent-action-ledger): Tamper-evident log of what AI agents did
 - [run-budget-guard](https://github.com/rcortez056-spec/run-budget-guard): Hard limits and loop detection for AI agent runs
@@ -76,7 +77,6 @@ Each one has tests, CI, and an Honest limits section.
 - [retry-storm](https://github.com/rcortez056-spec/retry-storm): Retry with backoff, jitter and a shared retry budget
 - [paste-guard](https://github.com/rcortez056-spec/paste-guard): Check text for secrets and personal data before you paste it
 - [log-lens](https://github.com/rcortez056-spec/log-lens): Turn a log file into an error timeline
-- [cron-map](https://github.com/rcortez056-spec/cron-map): Draw a crontab as a week map, find jobs that start together
 <!-- BUILT:END -->
 
 </td>
