@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="274" viewBox="0 0 400 274" role="img" aria-label="Most used languages">
 <rect width="400" height="274" rx="8" fill="#141321"/>
 <text x="20" y="34" fill="#fe428e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600">Most Used Languages</text>
-<text x="20" y="58" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Python</text>
+<text x="20" y="58" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">HTML</text>
 <rect x="130" y="48" width="210" height="10" rx="5" fill="#2a2940"/>
-<rect x="130" y="48" width="79.4" height="10" rx="5" fill="#3572A5"/>
-<text x="380" y="58" text-anchor="end" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">37.8%</text>
-<text x="20" y="88" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">HTML</text>
+<rect x="130" y="48" width="82.8" height="10" rx="5" fill="#e34c26"/>
+<text x="380" y="58" text-anchor="end" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">39.4%</text>
+<text x="20" y="88" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Python</text>
 <rect x="130" y="78" width="210" height="10" rx="5" fill="#2a2940"/>
-<rect x="130" y="78" width="66.0" height="10" rx="5" fill="#e34c26"/>
-<text x="380" y="88" text-anchor="end" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">31.4%</text>
+<rect x="130" y="78" width="73.7" height="10" rx="5" fill="#3572A5"/>
+<text x="380" y="88" text-anchor="end" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">35.1%</text>
 <text x="20" y="118" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">JavaScript</text>
 <rect x="130" y="108" width="210" height="10" rx="5" fill="#2a2940"/>
-<rect x="130" y="108" width="60.9" height="10" rx="5" fill="#f1e05a"/>
-<text x="380" y="118" text-anchor="end" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">29.0%</text>
+<rect x="130" y="108" width="50.3" height="10" rx="5" fill="#f1e05a"/>
+<text x="380" y="118" text-anchor="end" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">24.0%</text>
 <text x="20" y="148" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">TypeScript</text>
 <rect x="130" y="138" width="210" height="10" rx="5" fill="#2a2940"/>
 <rect x="130" y="138" width="2.0" height="10" rx="5" fill="#3178c6"/>
-<text x="380" y="148" text-anchor="end" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">0.7%</text>
+<text x="380" y="148" text-anchor="end" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">0.6%</text>
 <text x="20" y="178" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">CSS</text>
 <rect x="130" y="168" width="210" height="10" rx="5" fill="#2a2940"/>
 <rect x="130" y="168" width="2.0" height="10" rx="5" fill="#9b6bff"/>
-<text x="380" y="178" text-anchor="end" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">0.6%</text>
+<text x="380" y="178" text-anchor="end" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">0.5%</text>
 <text x="20" y="208" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">C</text>
 <rect x="130" y="198" width="210" height="10" rx="5" fill="#2a2940"/>
 <rect x="130" y="198" width="2.0" height="10" rx="5" fill="#aaaaaa"/>
-<text x="380" y="208" text-anchor="end" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">0.4%</text>
+<text x="380" y="208" text-anchor="end" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">0.3%</text>
 <text x="20" y="238" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Other</text>
 <rect x="130" y="228" width="210" height="10" rx="5" fill="#2a2940"/>
 <rect x="130" y="228" width="2.0" height="10" rx="5" fill="#8a8aa0"/>
-<text x="380" y="238" text-anchor="end" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">0.1%</text>
+<text x="380" y="238" text-anchor="end" fill="#a9fef7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">0.2%</text>
 </svg>
