@@ -61,7 +61,7 @@ Each one has tests, CI, and an Honest limits section.
 <tr>
 <td valign="middle">
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=rcortez056-spec&theme=radical&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<img src="language-stack.svg" alt="Most used languages across public repos" width="400">
 
 </td>
 <td valign="middle">
