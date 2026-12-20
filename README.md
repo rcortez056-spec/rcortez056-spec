@@ -27,7 +27,7 @@ And a companion for repeated prompts, a cache that refuses wrong matches:<br>
 <a href="https://lnkd.in/p/eZvBV6ZV"><img src="https://img.shields.io/badge/agent--os--mcp-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="agent-os-mcp"></a> <a href="https://lnkd.in/p/eZz8xmGp"><img src="https://img.shields.io/badge/outbound--sdr--agent-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="outbound-sdr-agent"></a>
 
 <p align="center">
-  <sub>60 agents built &nbsp;·&nbsp; 45 live demos &nbsp;·&nbsp; 13+ production pipelines &nbsp;·&nbsp; 235+ certifications</sub>
+  <sub>60 agents built &nbsp;·&nbsp; 46 live demos &nbsp;·&nbsp; 13+ production pipelines &nbsp;·&nbsp; 235+ certifications</sub>
 </p>
 
 ---
