@@ -14,6 +14,9 @@ Python and CLI, no dependencies, 38 tests, CI on 3.11 to 3.13. The demo page run
 
 Built from three of my earlier tools:<br>
 [![sentinel_guard_engine](https://img.shields.io/badge/sentinel__guard__engine-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/sentinel_guard_engine) [![agent-action-ledger](https://img.shields.io/badge/agent--action--ledger-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/agent-action-ledger) [![handoff-watchdog](https://img.shields.io/badge/handoff--watchdog-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/handoff-watchdog)
+
+And a companion for repeated prompts, a cache that refuses wrong matches:<br>
+[![similar-prompt-cache](https://img.shields.io/badge/similar--prompt--cache-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/similar-prompt-cache)
 <!-- FLAGSHIP:END -->
 
 # Ramon Cortez · AI Systems Architect
