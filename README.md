@@ -83,14 +83,14 @@ Each one has tests, CI, and an Honest limits section.
 **Built this month**
 
 <!-- BUILT:START -->
+- [guarded-agent-runner](https://github.com/rcortez056-spec/guarded-agent-runner): Run AI agents through a duplicate guard
+- [handoff-watchdog](https://github.com/rcortez056-spec/handoff-watchdog): Find handoff loops, repeated messages and deadlocks in a multi-agent trace
+- [context-compactor](https://github.com/rcortez056-spec/context-compactor): Shrink a long AI chat history to a token budget, and check which facts survived
 - [agent-reliability](https://github.com/rcortez056-spec/agent-reliability): Pre-deploy gate for AI agent repos
 - [mcp-config-audit](https://github.com/rcortez056-spec/mcp-config-audit): Static audit of MCP server config files
 - [prompt-clash](https://github.com/rcortez056-spec/prompt-clash): Find instructions that contradict each other inside an AI agent's system prompt
 - [red-team-harness](https://github.com/rcortez056-spec/red-team-harness): Attack your own AI agent and see what breaks
 - [agent-action-ledger](https://github.com/rcortez056-spec/agent-action-ledger): Tamper-evident log of what AI agents did
-- [run-budget-guard](https://github.com/rcortez056-spec/run-budget-guard): Hard limits and loop detection for AI agent runs
-- [answer-checker](https://github.com/rcortez056-spec/answer-checker): Rule checks for LLM output (JSON schema, numbers
-- [retry-storm](https://github.com/rcortez056-spec/retry-storm): Retry with backoff, jitter and a shared retry budget
 <!-- BUILT:END -->
 
 </td>
