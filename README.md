@@ -2,6 +2,19 @@
 <h2 align="center">🎆 Happy New Year 2027 🎆</h2>
 <!-- NEWYEAR:END -->
 
+<!-- FLAGSHIP:START -->
+## ⬡ Flagship: guarded-agent-runner
+
+**Run AI agents through a duplicate guard, a loop watchdog and a tamper-evident ledger.**
+An action never runs twice, a stuck hand-off loop is stopped, and every step goes into a hash-chained log that shows if anyone edits it.
+
+**[▶ Live demo](https://rcortez056-spec.github.io/guarded-agent-runner/)** · **[Source](https://github.com/rcortez056-spec/guarded-agent-runner)**
+
+Python and CLI, no dependencies, 38 tests, CI on 3.11 to 3.13. The demo page runs the same logic in JavaScript with scripted agents, and a test checks that both versions write identical ledgers. Honest limits are in the README.
+
+Built from three of my earlier tools: [sentinel_guard_engine](https://github.com/rcortez056-spec/sentinel_guard_engine), [agent-action-ledger](https://github.com/rcortez056-spec/agent-action-ledger) and [handoff-watchdog](https://github.com/rcortez056-spec/handoff-watchdog).
+<!-- FLAGSHIP:END -->
+
 # Ramon Cortez · AI Systems Architect
 
 [![Devpost](https://img.shields.io/badge/Devpost-003e54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/rcortez056-spec) [![DoraHacks](https://img.shields.io/badge/DoraHacks-Builder-ff6b35?style=for-the-badge&logo=hackthebox&logoColor=white)](https://dorahacks.io/builder/rcortez056-spec) [![Store](https://img.shields.io/badge/Store-d63a3a?style=for-the-badge&logo=google-chrome&logoColor=white)](https://store.ramoncortezai.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramon-cortez-a227a2112)
