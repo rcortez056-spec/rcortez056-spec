@@ -101,7 +101,7 @@ Each one has tests, CI, and an Honest limits section.
 <tr>
 <td valign="middle">
 
-<img src="language-stack.svg" alt="Most used languages across public repos" width="400">
+<img src="https://raw.githubusercontent.com/rcortez056-spec/rcortez056-spec/main/language-stack.svg" alt="Most used languages across public repos" width="400">
 
 </td>
 <td valign="middle">
