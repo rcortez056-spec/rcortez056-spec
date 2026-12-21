@@ -19,6 +19,20 @@ And a companion for repeated prompts, a cache that refuses wrong matches:<br>
 [![similar-prompt-cache](https://img.shields.io/badge/similar--prompt--cache-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/similar-prompt-cache)
 <!-- FLAGSHIP:END -->
 
+<!-- CRASHPROOF:START -->
+## ⬡ Also new: crashproof-agent
+
+**One agent loop that keeps going when the model misbehaves.**
+It repairs broken JSON, retries a flaky model, shrinks long histories, runs each side effect once and stops loops, and logs every step in a hash-chained ledger.
+
+**[▶ Live replay](https://rcortez056-spec.github.io/crashproof-agent/)** · **[Source](https://github.com/rcortez056-spec/crashproof-agent)**
+
+Python and CLI, standard library only, 61 tests, CI on 3.11 to 3.13. The replay page shows eight recorded runs; it does not execute the agent. Tested only with scripted models, and the README says so.
+
+Wires together five of my tools:<br>
+[![json-repair](https://img.shields.io/badge/json--repair-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/json-repair) [![context-compactor](https://img.shields.io/badge/context--compactor-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/context-compactor) [![similar-prompt-cache](https://img.shields.io/badge/similar--prompt--cache-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/similar-prompt-cache) [![guarded-agent-runner](https://img.shields.io/badge/guarded--agent--runner-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/guarded-agent-runner) [![handoff-watchdog](https://img.shields.io/badge/handoff--watchdog-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/handoff-watchdog)
+<!-- CRASHPROOF:END -->
+
 # Ramon Cortez · AI Systems Architect
 
 [![Devpost](https://img.shields.io/badge/Devpost-003e54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/rcortez056-spec) [![DoraHacks](https://img.shields.io/badge/DoraHacks-Builder-ff6b35?style=for-the-badge&logo=hackthebox&logoColor=white)](https://dorahacks.io/builder/rcortez056-spec) [![Store](https://img.shields.io/badge/Store-d63a3a?style=for-the-badge&logo=google-chrome&logoColor=white)](https://store.ramoncortezai.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramon-cortez-a227a2112)
@@ -127,13 +141,6 @@ Production-grade agentic workflows, autonomous backend pipelines, and low-code s
 > Built for enterprise environments where failure is not an option.
 
 ![Deterministic Guardrail Enforcement](https://github.com/rcortez056-spec/spec-assets/blob/79c8b235db81d9fb33ed418913ea4781604b252f/Screenshot_10-11-2026_184710_gemini.google.com.jpeg)
-
----
-
-## 🏗️ Core Architecture Stack
-* **Orchestration & Execution:** Relevance AI (Multi-agent routing, deterministic validation passes)
-* **Knowledge & Context Synthesis:** Claude
-* **Internal Tools & Validation:** Custom Netlify applications & GitHub CI/CD pipelines
 
 ---
 
