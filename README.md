@@ -11,6 +11,9 @@ An action never runs twice, a stuck hand-off loop is stopped, and every step goe
 **[▶ Live demo](https://rcortez056-spec.github.io/guarded-agent-runner/)** · **[Source](https://github.com/rcortez056-spec/guarded-agent-runner)**
 
 Python and CLI, no dependencies, 38 tests, CI on 3.11 to 3.13. The demo page runs the same logic in JavaScript with scripted agents, and a test checks that both versions write identical ledgers. Honest limits are in the README.
+
+Built from three of my earlier tools:<br>
+[![sentinel_guard_engine](https://img.shields.io/badge/sentinel__guard__engine-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/sentinel_guard_engine) [![agent-action-ledger](https://img.shields.io/badge/agent--action--ledger-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/agent-action-ledger) [![handoff-watchdog](https://img.shields.io/badge/handoff--watchdog-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/handoff-watchdog)
 <!-- FLAGSHIP:END -->
 
 <!-- CRASHPROOF:START -->
