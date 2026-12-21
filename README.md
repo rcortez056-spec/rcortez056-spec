@@ -98,14 +98,14 @@ Each one has tests, CI, and an Honest limits section.
 **Built this month**
 
 <!-- BUILT:START -->
+- [crashproof-agent](https://github.com/rcortez056-spec/crashproof-agent): One agent loop that repairs bad JSON, retries, compacts history
+- [json-repair](https://github.com/rcortez056-spec/json-repair): Repairs the broken JSON that language models write and lists every change it
+- [similar-prompt-cache](https://github.com/rcortez056-spec/similar-prompt-cache): Prompt cache that reuses near-identical answers and refuses wrong matches
 - [guarded-agent-runner](https://github.com/rcortez056-spec/guarded-agent-runner): Run AI agents through a duplicate guard
 - [handoff-watchdog](https://github.com/rcortez056-spec/handoff-watchdog): Find handoff loops, repeated messages and deadlocks in a multi-agent trace
 - [context-compactor](https://github.com/rcortez056-spec/context-compactor): Shrink a long AI chat history to a token budget, and check which facts survived
 - [agent-reliability](https://github.com/rcortez056-spec/agent-reliability): Pre-deploy gate for AI agent repos
 - [mcp-config-audit](https://github.com/rcortez056-spec/mcp-config-audit): Static audit of MCP server config files
-- [prompt-clash](https://github.com/rcortez056-spec/prompt-clash): Find instructions that contradict each other inside an AI agent's system prompt
-- [red-team-harness](https://github.com/rcortez056-spec/red-team-harness): Attack your own AI agent and see what breaks
-- [agent-action-ledger](https://github.com/rcortez056-spec/agent-action-ledger): Tamper-evident log of what AI agents did
 <!-- BUILT:END -->
 
 </td>
