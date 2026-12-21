@@ -33,6 +33,15 @@ Wires together five of my tools:<br>
 [![json-repair](https://img.shields.io/badge/json--repair-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/json-repair) [![context-compactor](https://img.shields.io/badge/context--compactor-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/context-compactor) [![similar-prompt-cache](https://img.shields.io/badge/similar--prompt--cache-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/similar-prompt-cache) [![guarded-agent-runner](https://img.shields.io/badge/guarded--agent--runner-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/guarded-agent-runner) [![handoff-watchdog](https://img.shields.io/badge/handoff--watchdog-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/handoff-watchdog)
 <!-- CRASHPROOF:END -->
 
+## Deterministic Guardrail Enforcement
+
+**Schema Validation · Credential Scanning · State Machine Routing**
+> Built for enterprise environments where failure is not an option.
+
+![Deterministic Guardrail Enforcement](https://github.com/rcortez056-spec/spec-assets/blob/79c8b235db81d9fb33ed418913ea4781604b252f/Screenshot_10-11-2026_184710_gemini.google.com.jpeg)
+
+---
+
 # Ramon Cortez · AI Systems Architect
 
 [![Devpost](https://img.shields.io/badge/Devpost-003e54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/rcortez056-spec) [![DoraHacks](https://img.shields.io/badge/DoraHacks-Builder-ff6b35?style=for-the-badge&logo=hackthebox&logoColor=white)](https://dorahacks.io/builder/rcortez056-spec) [![Store](https://img.shields.io/badge/Store-d63a3a?style=for-the-badge&logo=google-chrome&logoColor=white)](https://store.ramoncortezai.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramon-cortez-a227a2112)
@@ -134,15 +143,6 @@ Production-grade agentic workflows, autonomous backend pipelines, and low-code s
        
    [Access Full Client Package & Scope Guide](https://docs.google.com/document/d/1W3kjragvEpsg12eQYstqhjrljtsLWjqaclg2ety8eFY/edit?tab=t.0#heading=h.do45k9b144gm)
   > ⚠️ **Calendar is for prospective clients only.** Business owners looking to implement AI automation only — not for networking or general Q&A.
-
-## Deterministic Guardrail Enforcement
-
-**Schema Validation · Credential Scanning · State Machine Routing**
-> Built for enterprise environments where failure is not an option.
-
-![Deterministic Guardrail Enforcement](https://github.com/rcortez056-spec/spec-assets/blob/79c8b235db81d9fb33ed418913ea4781604b252f/Screenshot_10-11-2026_184710_gemini.google.com.jpeg)
-
----
 
 ## ⚡ GitBridge AI
 > *"Talk to your repo like it's a teammate."*
