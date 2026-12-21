@@ -33,12 +33,7 @@ Wires together five of my tools:<br>
 [![json-repair](https://img.shields.io/badge/json--repair-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/json-repair) [![context-compactor](https://img.shields.io/badge/context--compactor-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/context-compactor) [![similar-prompt-cache](https://img.shields.io/badge/similar--prompt--cache-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/similar-prompt-cache) [![guarded-agent-runner](https://img.shields.io/badge/guarded--agent--runner-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/guarded-agent-runner) [![handoff-watchdog](https://img.shields.io/badge/handoff--watchdog-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/handoff-watchdog)
 <!-- CRASHPROOF:END -->
 
-## Deterministic Guardrail Enforcement
 
-**Schema Validation · Credential Scanning · State Machine Routing**
-> Built for enterprise environments where failure is not an option.
-
-![Deterministic Guardrail Enforcement](https://github.com/rcortez056-spec/spec-assets/blob/79c8b235db81d9fb33ed418913ea4781604b252f/Screenshot_10-11-2026_184710_gemini.google.com.jpeg)
 
 ---
 
