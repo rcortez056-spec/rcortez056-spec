@@ -28,9 +28,6 @@ It repairs broken JSON, retries a flaky model, shrinks long histories, runs each
 **[▶ Live replay](https://rcortez056-spec.github.io/crashproof-agent/)** · **[Source](https://github.com/rcortez056-spec/crashproof-agent)**
 
 Python and CLI, standard library only, 61 tests, CI on 3.11 to 3.13. The replay page shows eight recorded runs; it does not execute the agent. Tested only with scripted models, and the README says so.
-
-Wires together five of my tools:<br>
-[![json-repair](https://img.shields.io/badge/json--repair-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/json-repair) [![context-compactor](https://img.shields.io/badge/context--compactor-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/context-compactor) [![similar-prompt-cache](https://img.shields.io/badge/similar--prompt--cache-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/similar-prompt-cache) [![guarded-agent-runner](https://img.shields.io/badge/guarded--agent--runner-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/guarded-agent-runner) [![handoff-watchdog](https://img.shields.io/badge/handoff--watchdog-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/handoff-watchdog)
 <!-- CRASHPROOF:END -->
 
 
