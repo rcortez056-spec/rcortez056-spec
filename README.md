@@ -3,7 +3,7 @@
 <!-- NEWYEAR:END -->
 
 <!-- FLAGSHIP:START -->
-## ⬡ Flagship: guarded-agent-runner
+## 🟢 Flagship: guarded-agent-runner
 
 **Run AI agents through a duplicate guard, a loop watchdog and a tamper-evident ledger.**
 An action never runs twice, a stuck hand-off loop is stopped, and every step goes into a hash-chained log that shows if anyone edits it.
@@ -11,16 +11,10 @@ An action never runs twice, a stuck hand-off loop is stopped, and every step goe
 **[▶ Live demo](https://rcortez056-spec.github.io/guarded-agent-runner/)** · **[Source](https://github.com/rcortez056-spec/guarded-agent-runner)**
 
 Python and CLI, no dependencies, 38 tests, CI on 3.11 to 3.13. The demo page runs the same logic in JavaScript with scripted agents, and a test checks that both versions write identical ledgers. Honest limits are in the README.
-
-Built from three of my earlier tools:<br>
-[![sentinel_guard_engine](https://img.shields.io/badge/sentinel__guard__engine-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/sentinel_guard_engine) [![agent-action-ledger](https://img.shields.io/badge/agent--action--ledger-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/agent-action-ledger) [![handoff-watchdog](https://img.shields.io/badge/handoff--watchdog-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/handoff-watchdog)
-
-And a companion for repeated prompts, a cache that refuses wrong matches:<br>
-[![similar-prompt-cache](https://img.shields.io/badge/similar--prompt--cache-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rcortez056-spec/similar-prompt-cache)
 <!-- FLAGSHIP:END -->
 
 <!-- CRASHPROOF:START -->
-## ⬡ Also new: crashproof-agent
+## 🟢 Also new: crashproof-agent
 
 **One agent loop that keeps going when the model misbehaves.**
 It repairs broken JSON, retries a flaky model, shrinks long histories, runs each side effect once and stops loops, and logs every step in a hash-chained ledger.
