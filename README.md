@@ -79,7 +79,7 @@ Intercepts every outbound API call an AI agent attempts to make — scoring it a
 <td valign="middle">
 
 **Right now**<br/>
-One new open-source tool a day through Jan 25.<br/>
+I ship a new tested tool almost every day, and I plan to keep that pace through 2027.<br/>
 Each one has tests, CI, and an Honest limits section.
 
 </td>
