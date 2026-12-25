@@ -103,6 +103,7 @@ Each one has tests, CI, and an Honest limits section.
 **Built this month**
 
 <!-- BUILT:START -->
+- [factrelay](https://github.com/rcortez056-spec/factrelay): Do the facts survive the handoff?
 - [repeatproof](https://github.com/rcortez056-spec/repeatproof): Run an AI agent's tasks many times and prove how often and how steadily it gets
 - [grade-wobble](https://github.com/rcortez056-spec/grade-wobble): Grade each essay several times with an AI grader and flag the grades that move
 - [finish-audit](https://github.com/rcortez056-spec/finish-audit): Find LLM responses that were silently cut off in your saved API logs
@@ -110,7 +111,6 @@ Each one has tests, CI, and an Honest limits section.
 - [llm-cassette](https://github.com/rcortez056-spec/llm-cassette): Record a model's replies once, replay them in tests
 - [crashproof-agent](https://github.com/rcortez056-spec/crashproof-agent): One agent loop that repairs bad JSON, retries, compacts history
 - [json-repair](https://github.com/rcortez056-spec/json-repair): Repairs the broken JSON that language models write and lists every change it
-- [similar-prompt-cache](https://github.com/rcortez056-spec/similar-prompt-cache): Prompt cache that reuses near-identical answers and refuses wrong matches
 <!-- BUILT:END -->
 
 </td>
