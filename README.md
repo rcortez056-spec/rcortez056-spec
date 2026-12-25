@@ -1,5 +1,5 @@
 <!-- NEWYEAR:START -->
-<h2 align="center">🎆 Happy New Year 2027 🎆</h2>
+<h2 align="center">🛡️ I Build AI Agents You Can Trust, and the Tests to Check Them 🛡️</h2>
 <!-- NEWYEAR:END -->
 
 <!-- FLAGSHIP:START -->
