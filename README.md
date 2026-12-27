@@ -103,14 +103,14 @@ Each one has tests, CI, and an Honest limits section.
 **Built this month**
 
 <!-- BUILT:START -->
+- [agent-black-box](https://github.com/rcortez056-spec/agent-black-box): Stop a risky AI agent action, record the run, and turn it into a test
+- [agent-flight-recorder](https://github.com/rcortez056-spec/agent-flight-recorder): Record what an AI agent did, replay it, and turn failures into tests
 - [cloud-climb](https://github.com/rcortez056-spec/cloud-climb): 60-second cloud-hopping booth game
 - [agent-date-check](https://github.com/rcortez056-spec/agent-date-check): Catches wrong dates in AI agent logs
 - [factrelay](https://github.com/rcortez056-spec/factrelay): Do the facts survive the handoff?
 - [repeatproof](https://github.com/rcortez056-spec/repeatproof): Run an AI agent's tasks many times and prove how often and how steadily it gets
 - [grade-wobble](https://github.com/rcortez056-spec/grade-wobble): Grade each essay several times with an AI grader and flag the grades that move
 - [finish-audit](https://github.com/rcortez056-spec/finish-audit): Find LLM responses that were silently cut off in your saved API logs
-- [pass-rate](https://github.com/rcortez056-spec/pass-rate): Run a command many times and see how often it really passes
-- [llm-cassette](https://github.com/rcortez056-spec/llm-cassette): Record a model's replies once, replay them in tests
 <!-- BUILT:END -->
 
 </td>
