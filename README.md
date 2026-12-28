@@ -7,15 +7,6 @@
 </p>
 <!-- NEWYEAR:END -->
 
-## 🔴 New: Go ahead, crash my agent
-
-Pull the plug while an agent is booking a trip, then see everything it left open and clean it up.
-
-**[▶ Live demo](https://rcortez056-spec.github.io/left-open/)** · **[Source](https://github.com/rcortez056-spec/left-open)**
-
-The bookings are pretend. The checking is real: the page runs the same Python as the tool, in your browser.
-
-<!-- FLAGSHIP:START -->
 ## 🟢 Flagship: guarded-agent-runner
 
 **Run AI agents through a duplicate guard, a loop watchdog and a tamper-evident ledger.**
