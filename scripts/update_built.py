@@ -34,9 +34,9 @@ def short(desc):
     if not desc:
         return ""
     t = re.split(r"(?<=[.!?])\s", desc)[0].split(":")[0].rstrip(".")
-    if len(t) > 80:
-        cut = t.rfind(",", 25, 80)
-        t = t[:cut] if cut != -1 else t[:80].rsplit(" ", 1)[0]
+    if len(t) > 100:
+        cut = t.rfind(",", 25, 100)
+        t = t[:cut] if cut != -1 else t[:100].rsplit(" ", 1)[0] + "…"
     return t.strip()
 
 

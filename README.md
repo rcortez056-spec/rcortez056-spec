@@ -109,7 +109,7 @@ Each one has tests, CI, and an Honest limits section.
 - [cloud-climb](https://github.com/rcortez056-spec/cloud-climb): 60-second cloud-hopping booth game
 - [agent-date-check](https://github.com/rcortez056-spec/agent-date-check): Catches wrong dates in AI agent logs
 - [factrelay](https://github.com/rcortez056-spec/factrelay): Do the facts survive the handoff?
-- [repeatproof](https://github.com/rcortez056-spec/repeatproof): Run an AI agent's tasks many times and prove how often and how steadily it gets
+- [repeatproof](https://github.com/rcortez056-spec/repeatproof): Run an AI agent's tasks many times and prove how often and how steadily it gets them right
 <!-- BUILT:END -->
 
 </td>
