@@ -1,6 +1,8 @@
 <!-- NEWYEAR:START -->
 <h2 align="center">🛡️ I Build AI Agents You Can Trust, and You Can Test Them Yourself 🛡️</h2>
 <p align="center">
+<a href="https://store.ramoncortezai.com"><img alt="Store" src="https://img.shields.io/badge/Store-d63a3a?style=for-the-badge&logo=google-chrome&logoColor=white"></a>
+<br>
 <a href="https://github.com/rcortez056-spec/repeatproof"><img alt="repeatproof" src="https://img.shields.io/badge/repeatproof-24292f?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://github.com/rcortez056-spec/factrelay"><img alt="factrelay" src="https://img.shields.io/badge/factrelay-24292f?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://github.com/rcortez056-spec/agent-trace-diff"><img alt="agent-trace-diff" src="https://img.shields.io/badge/agent--trace--diff-24292f?style=for-the-badge&logo=github&logoColor=white"></a>
@@ -37,7 +39,7 @@ Python and CLI, standard library only, 61 tests, CI on 3.11 to 3.13. The replay 
 
 # Ramon Cortez · AI Systems Architect
 
-[![Devpost](https://img.shields.io/badge/Devpost-003e54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/rcortez056-spec) [![DoraHacks](https://img.shields.io/badge/DoraHacks-Builder-ff6b35?style=for-the-badge&logo=hackthebox&logoColor=white)](https://dorahacks.io/builder/rcortez056-spec) [![Store](https://img.shields.io/badge/Store-d63a3a?style=for-the-badge&logo=google-chrome&logoColor=white)](https://store.ramoncortezai.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramon-cortez-a227a2112)
+[![Devpost](https://img.shields.io/badge/Devpost-003e54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/rcortez056-spec) [![DoraHacks](https://img.shields.io/badge/DoraHacks-Builder-ff6b35?style=for-the-badge&logo=hackthebox&logoColor=white)](https://dorahacks.io/builder/rcortez056-spec) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramon-cortez-a227a2112)
 
 <a href="https://lounge.ai/@rcortez056"><img src="https://lounge.ai/api/badge/rcortez056" alt="Ramon Cortez on AI Lounge" height="28"></a>
 <a href="https://lnkd.in/p/eZvBV6ZV"><img src="https://img.shields.io/badge/agent--os--mcp-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="agent-os-mcp"></a> <a href="https://lnkd.in/p/eZz8xmGp"><img src="https://img.shields.io/badge/outbound--sdr--agent-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="outbound-sdr-agent"></a>
