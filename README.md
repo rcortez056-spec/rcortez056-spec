@@ -48,6 +48,10 @@ Python and CLI, standard library only, 61 tests, CI on 3.11 to 3.13. The replay 
   <sub>60 agents built &nbsp;·&nbsp; 49 live demos &nbsp;·&nbsp; 13+ production pipelines &nbsp;·&nbsp; 235+ certifications</sub>
 </p>
 
+<p align="center">
+  <em>"When you're upfront about what something can't do, people have more reason to believe you about what it can."</em>
+</p>
+
 ---
 
 ## ⬡ Live Demos
