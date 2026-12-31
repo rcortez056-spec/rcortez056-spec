@@ -165,3 +165,7 @@ Production-grade agentic workflows, autonomous backend pipelines, and low-code s
 ---
 
 Join me on AI Lounge, the AI founder community · lounge.ai/r/@rcortez056 (invite code RCORTEZ056)
+
+## Support
+
+Shared as is. I don't offer free support.
