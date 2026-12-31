@@ -108,14 +108,14 @@ Each one has tests, CI, and an Honest limits section.
 **Built this month**
 
 <!-- BUILT:START -->
+- [year-one](https://github.com/rcortez056-spec/year-one): My first year with AI, month by month
+- [same-story](https://github.com/rcortez056-spec/same-story): Do your README, website and store listing say the same thing?
 - [left-open](https://github.com/rcortez056-spec/left-open): Find what an AI agent run opened and never closed
 - [tool-lint](https://github.com/rcortez056-spec/tool-lint): Check that your AI agent's tool list still matches the Python code behind it
 - [agent-black-box](https://github.com/rcortez056-spec/agent-black-box): Stop a risky AI agent action, record the run, and turn it into a test
 - [agent-flight-recorder](https://github.com/rcortez056-spec/agent-flight-recorder): Record what an AI agent did, replay it, and turn failures into tests
 - [cloud-climb](https://github.com/rcortez056-spec/cloud-climb): 60-second cloud-hopping booth game
 - [agent-date-check](https://github.com/rcortez056-spec/agent-date-check): Catches wrong dates in AI agent logs
-- [factrelay](https://github.com/rcortez056-spec/factrelay): Do the facts survive the handoff?
-- [repeatproof](https://github.com/rcortez056-spec/repeatproof): Run an AI agent's tasks many times and prove how often and how steadily it gets them right
 <!-- BUILT:END -->
 
 </td>
