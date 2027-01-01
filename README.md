@@ -63,16 +63,16 @@ Interactive wireframe mesh AI face. Cursor-tracking pupils, animated circuit tra
 
 ---
 
-Four autonomous AI systems — live in your browser, no setup required.
+Interactive demos that show how each system is designed. ARS, Avengers SOC and GitBridge are scripted simulations.
 
 **[ARS — Autonomous Reasoning System](https://ramoncortezai-demos.vercel.app/ars-demo.html)**
-AI reasons step-by-step: Domain Age → DKIM → SPF → Payload Analysis → Confidence Score. Autonomous **BLOCK / QUARANTINE / CLEAR** verdicts with full explainability and a simulated reasoning ledger.
+A walkthrough of step-by-step email threat triage ending in a **BLOCK / QUARANTINE / CLEAR** verdict, with a simulated reasoning ledger.
 
 **[Avengers SOC — Security Ops Dashboard](https://ramoncortezai-demos.vercel.app/avengers-soc.html)**
-Three AI systems unified — Email Threat Detector, Sentinel Guard Engine, and Tamper-Evident State Ledger — running live every 2.5 seconds.
+A dashboard mock-up of Email Threat Detector, Sentinel Guard Engine and Tamper-Evident State Ledger, with simulated events every 2.5 seconds.
 
 **[GitBridge AI — Natural Language GitHub Interface](https://ramoncortezai-demos.vercel.app/gitbridge-demo.html)**
-Talk to your repo in plain English. Ask about commits, diffs, branches, and open issues — the agent parses intent, routes the query, and shows the action log live. Zero setup, works instantly.
+A scripted preview of asking your repo about commits, diffs, branches and open issues in plain English, with an action log.
 
 **[Airlock — Egress & API Action Firewall](https://github.com/rcortez056-spec/airlock)**
 Intercepts every outbound API call an AI agent attempts to make — scoring it against a threat rules engine before it fires. BLOCK / QUARANTINE / ALLOW verdicts logged to a tamper-evident, append-only SHA-256 hash-chained ledger. Zero dependencies.
