@@ -108,6 +108,7 @@ Each one has tests, CI, and an Honest limits section.
 **Built this month**
 
 <!-- BUILT:START -->
+- [stop-check](https://github.com/rcortez056-spec/stop-check): Press Stop on your AI agent and see what still runs
 - [spendstop-demo](https://github.com/rcortez056-spec/spendstop-demo): Demo of SpendStop, a spending guard that stops AI agents before they run up a bill
 - [birthday-cake](https://github.com/rcortez056-spec/birthday-cake): A birthday cake with one candle for every GitHub repo
 - [year-one](https://github.com/rcortez056-spec/year-one): My first year with AI, month by month
@@ -115,7 +116,6 @@ Each one has tests, CI, and an Honest limits section.
 - [left-open](https://github.com/rcortez056-spec/left-open): Find what an AI agent run opened and never closed
 - [tool-lint](https://github.com/rcortez056-spec/tool-lint): Check that your AI agent's tool list still matches the Python code behind it
 - [agent-black-box](https://github.com/rcortez056-spec/agent-black-box): Stop a risky AI agent action, record the run, and turn it into a test
-- [agent-flight-recorder](https://github.com/rcortez056-spec/agent-flight-recorder): Record what an AI agent did, replay it, and turn failures into tests
 <!-- BUILT:END -->
 
 </td>
